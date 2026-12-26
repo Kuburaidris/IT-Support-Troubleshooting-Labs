@@ -27,9 +27,11 @@ My goal is to develop practical technical skills for IT support, application sup
 
 ## Practical Labs
 
+
 | Lab | Topic | Status |
 |---|---|---|
-| 001 | Default Gateway Connectivity Testing | Completed |
+| 001 | [Default Gateway Connectivity Testing](01-Networking/Lab-001-Default-Gateway.md) | Completed |
+
 
 ## Documentation Approach
 
